@@ -983,7 +983,7 @@
 }
 
 .footer-tagline {
-  font-size: 25px;
+  font-size: 20px;
   line-height: 1.6;
   color: #8a8a8a;
   max-width: 500px;
@@ -1036,7 +1036,7 @@
 .footer-contact span {
   color: #a3a3a3;
   text-decoration: none;
-  font-size: 20px;
+  font-size: 15px;
   transition: color 0.2s ease;
 }
 
