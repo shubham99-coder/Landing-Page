@@ -475,8 +475,8 @@
 
   margin: 20px;
   margin-top: 50px;
-  width: 400px;
-  height: 550px;
+  width: 350px;
+  height: 500px;
   background: var(--card-bg);
   border-radius: 20px;
   position: relative;
@@ -540,7 +540,7 @@
 
 .card__image {
   width: 100%;
-  height: 400px;
+  height: 350px;
   object-fit: cover;
   object-position: center;
   background: linear-gradient(45deg, #a78bfa, #8b5cf6);
@@ -579,7 +579,7 @@
 
 .card__title {
   color: var(--card-text);
-  font-size: 20px;
+  font-size: 15px;
   margin: 0;
   font-weight: 700;
   transition: all 0.3s ease;
@@ -604,7 +604,7 @@
 .card__price {
   color: var(--card-text);
   font-weight: 700;
-  font-size: 20px;
+  font-size: 15px;
   transition: all 0.3s ease;
   font-family: cursive;
 }
@@ -702,8 +702,8 @@
 
 .sec{
     display: flex;
-    gap: 20px;
-    margin-left: 30px;
+    gap: 5px;
+    margin-left: 10px;
 }
 .like{
   text-align: center;
@@ -720,7 +720,7 @@
 }
 .card2 {
  width: 600px;
- height: 330px;
+ height: 280px;
  position: relative;
  border: 3px ridge #149CEA;
  outline: none;
