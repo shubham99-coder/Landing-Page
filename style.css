@@ -716,12 +716,11 @@
 
 .review{
   display: flex;
-  gap: 30px;
   margin-top: 50px;
 }
 .card2 {
- width: 600px;
- height: 260px;
+ width: 400px;
+ height: 300px;
  position: relative;
  border: 3px ridge #149CEA;
  outline: none;
@@ -731,6 +730,7 @@
  border-radius: 20px;
  font-size: 16px;
  cursor: pointer;
+ margin-left: 16px;
 }
 
 
