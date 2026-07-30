@@ -1,3 +1,22 @@
+# Folio 📚
+
+**Folio** is a full-featured online bookstore landing page built around the tagline *"Where Every Page Tells a Story."*
+
+🔗 **Live demo:** https://bookstorelandingpage915.netlify.app/
+
+## Overview
+
+- **Navbar** — Logo, Home / Books / Cart links, and Log In / Sign Up buttons.
+- **Hero** — Free-shipping badge, headline, supporting copy, "Start Exploring" / "Join Free" CTAs, and trust stats (50K+ Books, 200+ Categories, 4.9★ Rating).
+- **Key Features** — Five highlighted cards: Massive Collection, Smart Search & Filter, Fast Doorstep Delivery, Digital & Print Options, and Curated Recommendations.
+- **Book Catalogue** — A scrollable product grid of real titles (*The Midnight Library*, *Atomic Habits*, *Dune*, *The Alchemist*, *Educated*, *Project Hail Mary*, and more), each with cover image, author, price, and stock status (Available / Coming Soon / Out of Stock), plus an "Explore All" link.
+- **Testimonials** — "What Readers Like About Us," three 5-star reviews from named customers covering book clubs, academic texts, and personalized recommendations.
+- **Footer** — Brand blurb, social icons, Explore / Company / Contact link columns, and copyright/legal links.
+
+## Design
+
+A clean, conversion-focused layout built for a bookstore audience, combining warm imagery with high-contrast dark/orange branding — going beyond a single-screen promo page into a genuinely functional storefront concept with catalogue, social proof, and contact info.
+
 ## 🚀 Getting Started
 
 ### Prerequisites
